@@ -20,7 +20,7 @@ interativos por meio de uma interface intuitiva construída com Streamlit.
 Clone este repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/Financial-Insights-Dashboard.git
+git clone https://github.com/RomeoDev3/Financial-Insights-Dashboard.git
 ```
 
 Entre na pasta do projeto:
