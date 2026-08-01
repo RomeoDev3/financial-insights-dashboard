@@ -1,0 +1,76 @@
+ID,Empresa,Cliente,Cidade,MeioPagamento,Parcelas,Valor, Data
+1,AURORA SUPERMERCADOS,Ana Feitosa Bezerra,Recife,PIX,1,350.67,2026-07-07
+2,AURORA SUPERMERCADOS,João Fernandes Lima,Olinda,Crédito,1,1235.96,2026-07-07
+3,AURORA SUPERMERCADOS,Maria Jéssica de Andrade,Recife,Crédito,1,655.04,2026-07-07
+4,AURORA SUPERMERCADOS,Pedro Nunes Feitosa,Jaboatão,Crédito,1,900.04,2026-07-07
+5,AURORA SUPERMERCADOS,Carlos José Albertins Allams,Recife,Débito,1,450.36,2026-07-07
+6,AURORA SUPERMERCADOS,Fernanda Fonseca de Organs,Olinda,Crédito,1,782.74,2026-07-07
+7,AURORA SUPERMERCADOS,Lucas Gabriel Souza Pereira,Recife,Crédito,1,2325.87,2026-07-07
+8,AURORA SUPERMERCADOS,Julia Gabriela Albuquerde Ramos,Jaboatão,Débito,1,544.65,2026-07-07
+9,AURORA SUPERMERCADOS,Bruno Pereira Silva Lima,Recife,PIX,1,120.55,2026-07-07
+10,AURORA SUPERMERCADOS,Amanda Gabriela dos Santos,Olinda,Crédito,1,982.88,2026-07-07
+11,AURORA SUPERMERCADOS,Larissa Almeida dos Santos,Recife,Débito,1,237.98,2026-07-07
+12,AURORA SUPERMERCADOS,Débora Maria Almeida Prado,Recife,Crédito,1,362.77,2026-07-07
+13,Aurora Supermercados,Lucas Henrique Almeida,Recife,PIX,1,86.45,2026-07-07
+14,Aurora Supermercados,Fernanda Cristina Souza,Olinda,Crédito,1,247.90,2026-07-07
+15,Aurora Supermercados,Carlos Eduardo Lima,Jaboatão,Débito,1,73.18,2026-07-07
+16,Aurora Supermercados,Amanda Beatriz Oliveira,Recife,Crédito,2,518.75,2026-07-07
+17,Aurora Supermercados,João Pedro da Silva,Recife,PIX,1,41.92,2026-07-07
+18,Aurora Supermercados,Mariana Alves Ferreira,Olinda,Crédito,1,194.38,2026-07-07
+19,Aurora Supermercados,Pedro Henrique Costa,Jaboatão,Débito,1,128.64,2026-07-07
+20,Aurora Supermercados,Isabela Gomes Rocha,Recife,Crédito,3,842.57,2026-07-07
+21,Aurora Supermercados,Rafael Martins Santos,Paulista,PIX,1,57.83,2026-07-07
+22,Aurora Supermercados,Juliana Fernandes Lima,Olinda,Crédito,1,309.44,2026-07-07
+23,Aurora Supermercados,Gabriel Oliveira Souza,Recife,Débito,1,92.16,2026-07-07
+24,Aurora Supermercados,Beatriz Costa Almeida,Jaboatão,Crédito,1,176.83,2026-07-07
+25,Aurora Supermercados,Matheus Henrique Silva,Recife,PIX,1,35.74,2026-07-07
+26,Aurora Supermercados,Larissa Mendes Rocha,Olinda,Crédito,4,1264.90,2026-07-07
+27,Aurora Supermercados,Thiago Fernandes Costa,Paulista,Débito,1,214.67,2026-07-07
+28,Aurora Supermercados,Ana Carolina Ribeiro,Recife,Crédito,1,154.92,2026-07-07
+29,Aurora Supermercados,Bruno Henrique Almeida,Jaboatão,PIX,1,68.31,2026-07-07
+30,Aurora Supermercados,Camila Pereira Santos,Olinda,Crédito,2,623.85,2026-07-07
+31,Aurora Supermercados,Renata Alves Barros,Recife,Crédito,1,182.47,2026-07-07
+32,Aurora Supermercados,Diego Henrique Moura,Olinda,PIX,1,56.83,2026-07-07
+33,Aurora Supermercados,Patrícia Gomes Silva,Jaboatão,Débito,1,97.26,2026-07-07
+34,Aurora Supermercados,Vinícius Costa Ribeiro,Recife,Crédito,2,438.91,2026-07-07
+35,Aurora Supermercados,Eduarda Martins Rocha,Paulista,Crédito,1,269.54,2026-07-07
+36,Aurora Supermercados,Gustavo Almeida Freitas,Olinda,PIX,1,43.75,2026-07-07
+37,Aurora Supermercados,Natália Barbosa Lima,Recife,Débito,1,118.92,2026-07-07
+38,Aurora Supermercados,Felipe Augusto Nunes,Jaboatão,Crédito,3,793.48,2026-07-07
+39,Aurora Supermercados,Priscila Ferreira Gomes,Recife,Crédito,1,152.87,2026-07-07
+40,Aurora Supermercados,Ricardo Oliveira Dias,Paulista,PIX,1,67.14,2026-07-07
+41,Aurora Supermercados,Aline Cristina Monteiro,Olinda,Débito,1,89.63,2026-07-07
+42,Aurora Supermercados,Leonardo Santos Melo,Recife,Crédito,1,315.28,2026-07-07
+43,Aurora Supermercados,Carolina Bezerra Alves,Jaboatão,PIX,1,74.31,2026-07-07
+44,Aurora Supermercados,Marcelo Henrique Batista,Recife,Crédito,4,1186.42,2026-07-07
+45,Aurora Supermercados,Vanessa Duarte Rocha,Olinda,Crédito,1,228.59,2026-07-07
+46,Aurora Supermercados,Rodrigo Cavalcanti Lima,Paulista,Débito,1,132.47,2026-07-07
+47,Aurora Supermercados,Juliane Mendes Costa,Recife,PIX,1,51.68,2026-07-07
+48,Aurora Supermercados,André Luiz Ferreira,Olinda,Crédito,2,574.93,2026-07-07
+49,Aurora Supermercados,Letícia Barbosa Nogueira,Jaboatão,Crédito,1,196.75,2026-07-07
+50,Aurora Supermercados,Henrique Almeida Castro,Recife,PIX,1,83.19,2026-07-07
+51,Aurora Supermercados,Sabrina Oliveira Ramos,Paulista,Débito,1,109.82,2026-07-07
+52,Aurora Supermercados,Caio Vinícius Pereira,Olinda,Crédito,1,347.64,2026-07-07
+53,Aurora Supermercados,Débora Cristina Lopes,Recife,PIX,1,45.93,2026-07-07
+54,Aurora Supermercados,Igor Fernandes Alves,Jaboatão,Crédito,5,1498.37,2026-07-07
+55,Aurora Supermercados,Melissa Cardoso Lima,Recife,Crédito,1,287.46,2026-07-07
+56,Aurora Supermercados,Renan Souza Oliveira,Olinda,Débito,1,141.28,2026-07-07
+57,Aurora Supermercados,Tatiane Moura Barros,Paulista,PIX,1,62.55,2026-07-07
+58,Aurora Supermercados,Alexandre Gomes Nascimento,Recife,Crédito,2,689.74,2026-07-07
+59,Aurora Supermercados,Monique Ferreira Silva,Jaboatão,Crédito,1,258.33,2026-07-07
+60,Aurora Supermercados,Daniel Costa Menezes,Olinda,PIX,1,79.41,2026-07-07
+61,Aurora Supermercados,Bruna Almeida Rocha,Recife,Débito,1,124.86,2026-07-07
+62,Aurora Supermercados,Paulo Henrique Gomes,Paulista,Crédito,3,932.18,2026-07-07
+63,Aurora Supermercados,Luana Vitória Santos,Olinda,Crédito,1,172.95,2026-07-07
+64,Aurora Supermercados,Samuel Ribeiro Freitas,Jaboatão,PIX,1,58.24,2026-07-07
+65,Aurora Supermercados,Cláudia Martins Oliveira,Recife,Débito,1,96.37,2026-07-07
+66,Aurora Supermercados,Victor Hugo Nascimento,Olinda,Crédito,2,481.26,2026-07-07
+67,Aurora Supermercados,Elisa Carvalho Lima,Paulista,Crédito,1,219.84,2026-07-07
+68,Aurora Supermercados,Fábio Augusto Rocha,Recife,PIX,1,39.72,2026-07-07
+69,Aurora Supermercados,Raquel Fernandes Moura,Jaboatão,Débito,1,114.53,2026-07-07
+70,Aurora Supermercados,Murilo Costa Barros,Olinda,Crédito,4,1279.65,2026-07-07
+71,Aurora Supermercados,Yasmin Beatriz Almeida,Recife,Crédito,1,264.11,2026-07-07
+72,Aurora Supermercados,José Ricardo Silva,Paulista,PIX,1,71.89,2026-07-07
+73,Aurora Supermercados,Lívia Helena Duarte,Jaboatão,Crédito,2,556.97,2026-07-07
+74,Aurora Supermercados,Otávio Mendes Ferreira,Recife,Débito,1,147.62,2026-07-07
+75,Aurora Supermercados,Cecília Andrade Gomes,Olinda,Crédito,1,198.43,2026-07-07
